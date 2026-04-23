@@ -1,0 +1,9 @@
+langgraph
+langchain-groq
+pydantic
+slack_bolt
+python-dotenv
+requests
+beautifulsoup4
+feedparser
+typing_extensions
